@@ -29,6 +29,8 @@ This is a simple macro that rolls a d20, then adds the result to the progress of
     // All done!
 
 
+***
+
 ### Barebones Macro - Modify Tracked Item Progress
 This is a template you can use to do whatever you want with. It contains the bare minimum you need to get by modifying an item's progress value.
 
@@ -38,7 +40,8 @@ This is a template you can use to do whatever you want with. It contains the bar
     let item = CrashTNT.getActivity(actorName, itemName);
     let newProgressValue;
 
-    // Do stuff here. Make sure at some point you set newProgressValue equal to some integer before you hit the last line.
+    // Do stuff here.
+    // Make sure at some point you set newProgressValue equal to some integer before you hit the last line.
     
     // Make the update
-    CrashTNT.updateActivityProgress(actorName, itemName, newProgress);
+    CrashTNT.updateActivityProgress(actorName, itemName, newProgressValue);
