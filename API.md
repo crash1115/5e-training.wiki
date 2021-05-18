@@ -1,10 +1,5 @@
-Under construction.
-
-# The Tracked Item Object Schema
-- TBA
-
-
 # Methods
+These are the methods you can call from macros or your own module, if you so choose.
 
 ### CrashTNT.updateActivityProgress(actorName, itemName, newProgress)
 Ex: `CrashTNT.updateActivity("Nazir", "Smithing Proficiency", 75)`
