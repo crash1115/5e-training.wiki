@@ -17,6 +17,8 @@ All that feedback has really encouraged me to open up what you can do with the m
 * Create skill challenges
 * And a whole lot more!
 
+Feel free to browse through the wiki to get a better idea of how it all works and what it looks like!
+
 # Thank You!
 Thanks for checking this project out. I hope you can find cool new ways to use it in your games, and I really look forward to hearing about them!
 
