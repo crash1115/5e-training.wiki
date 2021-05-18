@@ -1,4 +1,4 @@
-Under construction.
+Here are just a few sample macros to get you started. I'll be adding more over time.
 
 ### Roll a D20 and add result to progress
 This is a simple macro that rolls a d20, then adds the result to the progress of actor Joe Smith's tracked item called Roll Lots of D20s.
