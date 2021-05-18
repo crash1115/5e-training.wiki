@@ -1,6 +1,5 @@
 ![](https://raw.githubusercontent.com/crash1115/5e-training/dev/media/cover.png)
 
-# About This Project
 Crash's Tracking & Training (formerly known as Crash's Downtime Tracking) is a module for use with Foundry VTT and the dnd5e system. It creates a tab on the character sheet that allows players and GMs to keep track of... well, anything!
 
 # Where It Came From
