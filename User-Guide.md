@@ -43,9 +43,9 @@ Below the Module Controls you'll find the list of items the actor is tracking. T
 # Creating & Editing Tracked Items
 The Create / Edit Tracked Item dialog is the main interface for creating and editing tracked items. There are a few variations depending on what kind of item you're working with:
 
-[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_fixed.PNG|width=350px]]
-[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_macro.PNG|width=350px]]
-[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_tool.PNG|width=350px]]
+[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_fixed.PNG|width=270px]]
+[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_macro.PNG|width=270px]]
+[[https://raw.githubusercontent.com/crash1115/5e-training/dev/media/edit_item_tool.PNG|width=270px]]
 
 ## General Information
 **ID:** This field is readonly, which means you can't enter anything into it. It's here to allow you to easily grab the item's ID if you need it for code reasons.
